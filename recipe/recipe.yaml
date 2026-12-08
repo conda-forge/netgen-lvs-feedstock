@@ -1,5 +1,5 @@
 context:
-  version: "1.5.335"
+  version: "1.5.336"
 
 package:
   name: netgen-lvs
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/RTimothyEdwards/netgen/archive/${{ version }}.tar.gz
-  sha256: 668da09e5ded464ac870962ef6b87493af8ff898cee098928249b62e77cf6963
+  sha256: 9a9cf8fd6f7db8341b590473ec3ab9354bb3a25545af8877625d90a2e818f724
 
 build:
   number: 0
